@@ -1,0 +1,33 @@
+# word_analyzer.py
+# Name: Ryan Ferri
+# Date: 4/21/26
+# Description: Promp the use to enter words and find the shortest and longest.
+
+# prompting the user and asking them how many words they would like to enter. 
+user_input = int(input("How many words would you like to enter? "))
+
+# establishing variables
+word = input("Enter a word: ")
+shortest_word = word
+longest_word = word
+tot_length = len(word)
+
+# processing the remaining words
+for i in range(1,shortest_word):
+  word = input("Enter a word: ")
+
+  if len(word) < len(shortest_word):
+    shortest_word = word
+  if len(word) > len(longest_word):
+    longest_word = word
+  tot_length += len(word)
+
+# calculating the average
+average_length = tot_length / user_input
+
+#output
+print(shortest_word)
+print(longest_word)
+print(average_length)
+
+# calculate the averag  averag
